@@ -1,0 +1,13 @@
+{
+ "orders": 20,
+ "per_order_sources": ">=3（图纸/叠层表PDF/邮件/手写扫描）",
+ "difficulty_coverage": {
+  "多处不同写法": 20,
+  "邮件覆盖": 8,
+  "互相矛盾": 10,
+  "整项未提及": 20,
+  "手写划改": 8
+ },
+ "with_conflict_or_missing": 20,
+ "data_source": "自造模拟样例，不含任何真实客户资料"
+}

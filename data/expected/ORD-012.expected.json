@@ -1,0 +1,23 @@
+{
+ "order_id": "ORD-012",
+ "expected_requirements": {
+  "层数": "4",
+  "板厚": "1.55mm",
+  "铜厚": "2oz",
+  "表面处理": "沉金"
+ },
+ "expected_conflicts": [],
+ "expected_unmentioned": [
+  "板材"
+ ],
+ "difficulty_tags": [
+  "多处不同写法",
+  "手写划改",
+  "整项未提及"
+ ],
+ "notes": [
+  "同一要求换单位写法：板厚 1.55mm / 61.0 mil",
+  "手写划改：铜厚 1oz -> 2oz",
+  "未提及：板材"
+ ]
+}

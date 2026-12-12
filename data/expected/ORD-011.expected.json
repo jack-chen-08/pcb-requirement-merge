@@ -1,0 +1,26 @@
+{
+ "order_id": "ORD-011",
+ "expected_requirements": {
+  "层数": "6",
+  "板厚": "1.6mm",
+  "铜厚": "1oz",
+  "表面处理": "HASL"
+ },
+ "expected_conflicts": [
+  "公差"
+ ],
+ "expected_unmentioned": [
+  "特殊工艺"
+ ],
+ "difficulty_tags": [
+  "多处不同写法",
+  "邮件覆盖",
+  "互相矛盾",
+  "整项未提及"
+ ],
+ "notes": [
+  "同一要求换单位写法：板厚 1.6mm / 63.0 mil",
+  "矛盾：公差 ±0.1 / ±0.15",
+  "未提及：特殊工艺"
+ ]
+}

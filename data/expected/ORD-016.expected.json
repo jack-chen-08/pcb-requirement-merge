@@ -1,0 +1,22 @@
+{
+ "order_id": "ORD-016",
+ "expected_requirements": {
+  "层数": "4",
+  "板厚": "1.6mm",
+  "铜厚": "0.5oz",
+  "表面处理": "ENIG"
+ },
+ "expected_conflicts": [],
+ "expected_unmentioned": [
+  "阻抗",
+  "特殊工艺"
+ ],
+ "difficulty_tags": [
+  "多处不同写法",
+  "整项未提及"
+ ],
+ "notes": [
+  "同一要求换单位写法：板厚 1.6mm / 63.0 mil",
+  "未提及：阻抗、特殊工艺"
+ ]
+}

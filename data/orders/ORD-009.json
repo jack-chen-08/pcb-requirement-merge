@@ -1,0 +1,94 @@
+{
+ "order_id": "ORD-009",
+ "items": [
+  {
+   "item": "层数",
+   "value": "10",
+   "quote": "Layer count: 10",
+   "source": {
+    "file": "ORD-009_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     120,
+     44
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "板厚",
+   "value": "2.4mm",
+   "quote": "Board thickness 2.4mm",
+   "source": {
+    "file": "ORD-009_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     126,
+     52
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "铜厚",
+   "value": "1oz",
+   "quote": "Copper weight: 1oz",
+   "source": {
+    "file": "ORD-009_stackup.pdf",
+    "page": 1
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "表面处理",
+   "value": "ENIG",
+   "quote": "Surface finish: ENIG",
+   "source": {
+    "file": "ORD-009_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     130,
+     60
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "成品板厚",
+   "value": "94.5 mil",
+   "quote": "Finished thickness: 94.5 mil",
+   "source": {
+    "file": "ORD-009_stackup.pdf",
+    "page": 2
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "表面处理",
+   "value": "HASL",
+   "quote": "Please note the final surface finish must be ENIG per our customer requirement.",
+   "source": {
+    "file": "ORD-009_mail_3.eml",
+    "page": "第3封第2段"
+   },
+   "status": "confirmed",
+   "overrides": "以本邮件为准，覆盖图纸技术栏的表面处理"
+  },
+  {
+   "item": "铜厚",
+   "value": "2oz",
+   "quote": "铜厚 1oz 划掉，旁注 2oz",
+   "source": {
+    "file": "ORD-009_handwritten_scan.pdf",
+    "page": 3,
+    "coord": [
+     210,
+     330
+    ]
+   },
+   "status": "confirmed",
+   "overrides": "手写划改：原 1oz，改为 2oz"
+  }
+ ],
+ "note": "模拟订单，自造样例；不含真实客户资料"
+}

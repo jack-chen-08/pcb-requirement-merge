@@ -1,0 +1,102 @@
+{
+ "order_id": "ORD-005",
+ "items": [
+  {
+   "item": "层数",
+   "value": "4",
+   "quote": "Layer count: 4",
+   "source": {
+    "file": "ORD-005_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     120,
+     44
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "板厚",
+   "value": "62mil",
+   "quote": "Board thickness 62mil",
+   "source": {
+    "file": "ORD-005_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     126,
+     52
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "铜厚",
+   "value": "1oz",
+   "quote": "Copper weight: 1oz",
+   "source": {
+    "file": "ORD-005_stackup.pdf",
+    "page": 1
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "表面处理",
+   "value": "ENIG",
+   "quote": "Surface finish: ENIG",
+   "source": {
+    "file": "ORD-005_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     130,
+     60
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "成品板厚",
+   "value": "1.57 mm",
+   "quote": "Finished thickness: 1.57 mm",
+   "source": {
+    "file": "ORD-005_stackup.pdf",
+    "page": 2
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "表面处理",
+   "value": "ENIG",
+   "quote": "Surface finish per drawing: ENIG, no change.",
+   "source": {
+    "file": "ORD-005_mail_2.eml",
+    "page": "第2封第4段"
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "公差",
+   "value": "±0.1mm",
+   "quote": "Tolerance ±0.1 mm",
+   "source": {
+    "file": "ORD-005_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     150,
+     88
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "公差",
+   "value": "±0.15mm",
+   "quote": "Tolerance ±0.15 mm on outline",
+   "source": {
+    "file": "ORD-005_mail_5.eml",
+    "page": "第5封第2段"
+   },
+   "status": "confirmed"
+  }
+ ],
+ "note": "模拟订单，自造样例；不含真实客户资料"
+}

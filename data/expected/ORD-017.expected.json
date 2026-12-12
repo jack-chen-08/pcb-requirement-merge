@@ -1,0 +1,24 @@
+{
+ "order_id": "ORD-017",
+ "expected_requirements": {
+  "层数": "12",
+  "板厚": "2.6mm",
+  "铜厚": "2oz",
+  "表面处理": "HASL"
+ },
+ "expected_conflicts": [],
+ "expected_unmentioned": [
+  "阻焊颜色"
+ ],
+ "difficulty_tags": [
+  "多处不同写法",
+  "手写划改",
+  "邮件覆盖",
+  "整项未提及"
+ ],
+ "notes": [
+  "同一要求换单位写法：板厚 2.6mm / 102.4 mil",
+  "手写划改：铜厚 1oz -> 2oz",
+  "未提及：阻焊颜色"
+ ]
+}

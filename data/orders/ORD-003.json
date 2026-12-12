@@ -1,0 +1,102 @@
+{
+ "order_id": "ORD-003",
+ "items": [
+  {
+   "item": "层数",
+   "value": "2",
+   "quote": "Layer count: 2",
+   "source": {
+    "file": "ORD-003_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     120,
+     44
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "板厚",
+   "value": "1.6 mm",
+   "quote": "Board thickness 1.6 mm",
+   "source": {
+    "file": "ORD-003_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     126,
+     52
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "铜厚",
+   "value": "35µm",
+   "quote": "Copper weight: 35µm",
+   "source": {
+    "file": "ORD-003_stackup.pdf",
+    "page": 1
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "表面处理",
+   "value": "OSP",
+   "quote": "Surface finish: OSP",
+   "source": {
+    "file": "ORD-003_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     130,
+     60
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "成品板厚",
+   "value": "63.0 mil",
+   "quote": "Finished thickness: 63.0 mil",
+   "source": {
+    "file": "ORD-003_stackup.pdf",
+    "page": 2
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "表面处理",
+   "value": "OSP",
+   "quote": "Surface finish per drawing: OSP, no change.",
+   "source": {
+    "file": "ORD-003_mail_2.eml",
+    "page": "第2封第4段"
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "阻焊颜色",
+   "value": "绿色",
+   "quote": "Solder mask: green",
+   "source": {
+    "file": "ORD-003_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     140,
+     70
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "阻焊颜色",
+   "value": "蓝色",
+   "quote": "Solder mask color: blue (per customer email)",
+   "source": {
+    "file": "ORD-003_mail_4.eml",
+    "page": "第4封第1段"
+   },
+   "status": "confirmed"
+  }
+ ],
+ "note": "模拟订单，自造样例；不含真实客户资料"
+}

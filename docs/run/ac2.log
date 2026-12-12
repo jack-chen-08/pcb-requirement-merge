@@ -1,0 +1,4 @@
+$ python3 -c "import json;d=json.load(open('/tmp/run4621b/ORD-001.requirements.json'));r=d['requirements'][0];print('row keys:',list(r));print('quote:',r['sources'][0]['quote']);print('source:',r['sources'][0]['source'])"
+row keys: ['item', 'value', 'variants', 'conflict', 'status', 'basis', 'sources']
+quote: Layer count: 4
+source: {'file': 'ORD-001_drawing.dxf', 'page': None, 'layer': 'NOTES', 'coord': [120, 44], 'note': None}

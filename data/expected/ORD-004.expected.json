@@ -1,0 +1,24 @@
+{
+ "order_id": "ORD-004",
+ "expected_requirements": {
+  "层数": "8",
+  "板厚": "2.0mm",
+  "铜厚": "2oz",
+  "表面处理": "ENIG"
+ },
+ "expected_conflicts": [],
+ "expected_unmentioned": [
+  "外形尺寸"
+ ],
+ "difficulty_tags": [
+  "多处不同写法",
+  "手写划改",
+  "邮件覆盖",
+  "整项未提及"
+ ],
+ "notes": [
+  "同一要求换单位写法：板厚 2.0mm / 78.7 mil",
+  "手写划改：铜厚 1oz -> 2oz",
+  "未提及：外形尺寸"
+ ]
+}

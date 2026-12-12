@@ -1,0 +1,102 @@
+{
+ "order_id": "ORD-018",
+ "items": [
+  {
+   "item": "层数",
+   "value": "4",
+   "quote": "Layer count: 4",
+   "source": {
+    "file": "ORD-018_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     120,
+     44
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "板厚",
+   "value": "1.6mm",
+   "quote": "Board thickness 1.6mm",
+   "source": {
+    "file": "ORD-018_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     126,
+     52
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "铜厚",
+   "value": "1oz",
+   "quote": "Copper weight: 1oz",
+   "source": {
+    "file": "ORD-018_stackup.pdf",
+    "page": 1
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "表面处理",
+   "value": "沉金",
+   "quote": "Surface finish: 沉金",
+   "source": {
+    "file": "ORD-018_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     130,
+     60
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "成品板厚",
+   "value": "63.0 mil",
+   "quote": "Finished thickness: 63.0 mil",
+   "source": {
+    "file": "ORD-018_stackup.pdf",
+    "page": 2
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "表面处理",
+   "value": "沉金",
+   "quote": "Surface finish per drawing: 沉金, no change.",
+   "source": {
+    "file": "ORD-018_mail_2.eml",
+    "page": "第2封第4段"
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "公差",
+   "value": "±0.1mm",
+   "quote": "Tolerance ±0.1 mm",
+   "source": {
+    "file": "ORD-018_drawing.dxf",
+    "layer": "NOTES",
+    "coord": [
+     150,
+     88
+    ]
+   },
+   "status": "confirmed"
+  },
+  {
+   "item": "公差",
+   "value": "±0.15mm",
+   "quote": "Tolerance ±0.15 mm on outline",
+   "source": {
+    "file": "ORD-018_mail_5.eml",
+    "page": "第5封第2段"
+   },
+   "status": "confirmed"
+  }
+ ],
+ "note": "模拟订单，自造样例；不含真实客户资料"
+}

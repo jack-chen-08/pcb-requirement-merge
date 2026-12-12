@@ -1,0 +1,5 @@
+$ python3 -m merger.cli data/orders/ORD-001.json -o /tmp/run4621b && ls -l /tmp/run4621b
+ORD-001                      items=5 conflicts=1 review=1 unmentioned=8
+total 12
+-rw-r--r-- 1 ubuntuuser ubuntuuser 2968 Dec 12 15:43 ORD-001.html
+-rw-r--r-- 1 ubuntuuser ubuntuuser 4200 Dec 12 15:43 ORD-001.requirements.json
