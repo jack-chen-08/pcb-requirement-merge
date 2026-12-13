@@ -30,6 +30,12 @@ python3 -m merger.cli data/orders/ORD-001.json -o out
 python3 -m merger.cli data/orders -o out
 ```
 
+另导出 CSV（Excel 双击即开，UTF-8 带 BOM）：
+
+```bash
+python3 -m merger.cli data/orders -o out --export csv   # 另出 ORD-xxx.requirements.csv
+```
+
 自定义要求项清单（不传则用 `docs/items.md` 里那 13 项）：
 
 ```bash

@@ -145,3 +145,20 @@ def test_ac8_spotcheck_second_batch(tmp_path):
     assert by["表面处理"]["conflict"] is False
     assert "阻抗" in res["unmentioned"]
     assert res["stats"]["items"] == len(res["requirements"])
+
+
+def test_ac2_export_csv():
+    """AC2「另可导出 Excel 或 CSV」"""
+    import csv
+    import tempfile
+    out = tempfile.mkdtemp()
+    subprocess.run([sys.executable, "-m", "merger.cli", "data/orders", "-o", out, "--export", "csv"],
+                   check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
+    files = sorted(f for f in os.listdir(out) if f.endswith(".requirements.csv"))
+    assert len(files) == 20, len(files)
+    with open(os.path.join(out, files[0]), encoding="utf-8-sig", newline="") as fh:
+        rows = list(csv.reader(fh))
+    assert rows[0][:4] == ["order_id", "item", "value", "variants"], rows[0]
+    assert len(rows) > 5
+    with open(os.path.join(out, files[0]), "rb") as fh:
+        assert fh.read(3) == b"\xef\xbb\xbf"          # BOM，Excel 中文不乱码
